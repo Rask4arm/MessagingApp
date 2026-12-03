@@ -26,29 +26,30 @@
     <TextView
         android:id="@+id/textName"
         android:layout_width="0dp"
-        android:layout_height="0dp"
+        android:layout_height="wrap_content"
         android:layout_marginStart="8dp"
         android:layout_marginEnd="8dp"
-        android:maxLines="1"
         android:ellipsize="end"
+        android:maxLines="1"
         android:textColor="@color/primary_text"
         android:textSize="13sp"
-        app:layout_constraintStart_toEndOf="@id/imageProfile"
+        app:layout_constraintBottom_toTopOf="@id/viewSupporter"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toTopOf="@id/viewSupporter"/>
+        app:layout_constraintStart_toEndOf="@id/imageProfile" />
 
     <TextView
         android:id="@+id/textEmail"
         android:layout_width="0dp"
-        android:layout_height="0dp"
+        android:layout_height="wrap_content"
         android:layout_marginStart="8dp"
         android:layout_marginEnd="8dp"
-        android:maxLines="1"
         android:ellipsize="end"
+        android:maxLines="1"
         android:textColor="@color/secondary_text"
         android:textSize="13sp"
-        app:layout_constraintStart_toEndOf="@id/imageProfile"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/viewSupporter"/>
+        app:layout_constraintStart_toEndOf="@id/imageProfile"
+        app:layout_constraintTop_toBottomOf="@id/viewSupporter" />
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

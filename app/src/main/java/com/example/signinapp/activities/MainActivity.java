@@ -7,13 +7,8 @@ import android.os.Bundle;
 import android.util.Base64;
 import android.widget.Toast;
 
-import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
-import com.example.signinapp.R;
 import com.example.signinapp.databinding.ActivityMainBinding;
 import com.example.signinapp.utilites.Constants;
 import com.example.signinapp.utilites.PreferenceManager;
@@ -23,7 +18,6 @@ import com.google.firebase.firestore.FirebaseFirestore;
 import com.google.firebase.messaging.FirebaseMessaging;
 
 import java.util.HashMap;
-import java.util.Objects;
 
 
 /**
@@ -55,6 +49,9 @@ public class MainActivity extends AppCompatActivity {
 
     private void setListeners(){
         binding.imagesSignOut.setOnClickListener(v -> signOut());
+
+        binding.fabNewChat.setOnClickListener(v ->
+                startActivity(new Intent(getApplicationContext(), UserActivity.class)));
     }
 
     private void loadUserDetails(){
@@ -69,7 +66,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void getToken(){
-        FirebaseMessaging.getInstance().getToken().addOnSuccessListener(this::showToast);
+        FirebaseMessaging.getInstance().getToken().addOnSuccessListener(this::updateToken);
     }
 
     private void updateToken(String token){
