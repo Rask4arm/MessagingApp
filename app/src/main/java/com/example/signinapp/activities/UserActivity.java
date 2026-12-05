@@ -20,6 +20,10 @@ import com.google.firebase.firestore.QuerySnapshot;
 import java.util.ArrayList;
 import java.util.List;
 
+
+/**
+ * Class that handles rerouting to the chatActivity and lets the user choose who to talk to
+ */
 public class UserActivity extends AppCompatActivity implements UserListener {
 
     private ActivityUserBinding binding;
@@ -82,6 +86,10 @@ public class UserActivity extends AppCompatActivity implements UserListener {
         binding.textErrorMessage.setVisibility(View.VISIBLE);
     }
 
+    /**
+     * loading icon
+     * @param isLoading boolean if it should show as loading
+     */
     private void loading(Boolean isLoading){
         if(isLoading){
             binding.progressBar.setVisibility(View.VISIBLE);
@@ -89,6 +97,11 @@ public class UserActivity extends AppCompatActivity implements UserListener {
             binding.progressBar.setVisibility(View.INVISIBLE);
         }
     }
+
+    /**
+     * triggers when a user is clicked
+     * @param user the user that is clicked that the actual user wants to message
+     */
 
     @Override
     public void onUserClicked(User user) {

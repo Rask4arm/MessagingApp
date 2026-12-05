@@ -15,7 +15,7 @@ import com.example.signinapp.models.ChatMessage;
 import java.util.List;
 
 /**
- *
+ * Adapter for the chat recycle view
  */
 public class ChatAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder>{
 
@@ -28,10 +28,10 @@ public class ChatAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder>{
     public static final int VIEW_TYPE_RECEIVED = 2;
 
     /**
-     *
-     * @param chatMessages
-     * @param receiverProfileImage
-     * @param sendId
+     * constructor
+     * @param chatMessages the chat messages
+     * @param receiverProfileImage the profile pic
+     * @param sendId the sender id
      */
     public ChatAdapter(List<ChatMessage> chatMessages, Bitmap receiverProfileImage, String sendId) {
         this.chatMessages = chatMessages;
@@ -93,7 +93,7 @@ public class ChatAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder>{
     }
 
     /**
-     *
+     * Class that holds the received messages
      */
     static class ReceiverMessageViewHolder extends RecyclerView.ViewHolder{
         private final ItemContainerReceivedMessageBinding binding;

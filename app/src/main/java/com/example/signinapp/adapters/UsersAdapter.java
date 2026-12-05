@@ -17,6 +17,9 @@ import com.example.signinapp.models.User;
 
 import java.util.List;
 
+/**
+ * Adapter for the recycle view of all the users
+ */
 public class UsersAdapter extends RecyclerView.Adapter<UsersAdapter.UserViewHolder>{
 
     private final List<User> users;
